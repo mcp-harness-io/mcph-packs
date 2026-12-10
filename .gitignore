@@ -49,3 +49,6 @@ cover/
 
 # Harness
 .mcph/
+
+# Claude
+.claude/
