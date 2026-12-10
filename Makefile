@@ -1,5 +1,5 @@
 .DEFAULT_GOAL := help
-.PHONY: help setup lint verify test clean
+.PHONY: help setup lint verify test build clean
 
 help: ## Show available targets
 	@grep -E '^[a-zA-Z_-]+:.*?## ' $(MAKEFILE_LIST) | awk 'BEGIN {FS = ":.*?## "}; {printf "  %-10s %s\n", $$1, $$2}'
@@ -21,6 +21,9 @@ verify: ## Verify all packs
 test: lint verify ## Run linter, pack verification, and test suite
 	uv run pytest
 
+build: ## Build distribution packages (sdist and wheel)
+	uv build
+
 clean: ## Remove build artifacts and caches
-	rm -rf .pytest_cache .ruff_cache
+	rm -rf .pytest_cache .ruff_cache dist build
 	find . -type d -name __pycache__ -not -path "./.venv/*" -prune -exec rm -rf {} +

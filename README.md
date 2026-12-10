@@ -25,7 +25,10 @@ To use a pack from this repository in your `mcph.yaml`, reference it under `exte
 ```yaml
 # mcph.yaml
 extends:
-  # Using the Git repository with a pinned tag and pack path
+  # When mcph-packs is installed as a Python dependency
+  - builtin:core
+
+  # Or using the Git repository with a pinned tag and pack path
   - git+https://github.com/mcp-harness-io/mcph-packs.git@v1.0.0#path=packs/core
 
 servers:
@@ -43,12 +46,33 @@ $ mcph doctor rules
 
 ---
 
+## Python Package API & Discovery
+
+When `mcph-packs` is installed as a Python dependency, standard packs are registered via entry points (`mcph.packs`) and discoverable via Python:
+
+```python
+import mcph_packs
+
+# List all available packs
+packs = mcph_packs.list_packs()  # ["core", ...]
+
+# Get pack directory Path
+core_path = mcph_packs.get_pack_path("core")
+# Or direct attribute access
+core_path = mcph_packs.core
+```
+
+---
+
 ## Repository Structure
 
 ```text
 mcph-packs/
 ├── pyproject.toml
 ├── .github/workflows/ci.yml
+├── src/
+│   └── mcph_packs/            # Package entry points and discovery helpers
+├── tests/                     # Packaging and integration tests
 └── packs/
     └── <pack-name>/
         ├── mcph-pack.yaml     # Pack manifest (name, version, description, rules, rubrics)
