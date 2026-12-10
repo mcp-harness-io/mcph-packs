@@ -1,10 +1,12 @@
 # MCP Harness Packs (`mcph-packs`)
 
-Official and community-contributed Harness Packs for [MCP Harness (`mcph`)](https://github.com/mcp-harness-io/mcph).
+Official and community-contributed Harness Packs for [MCP Harness (`mcph`)](https://github.com/mcp-harness-io/mcph) ([Documentation](https://mcp-harness-io.github.io/mcph/latest/)).
 
 A **Harness Pack** extends `mcph` with reusable:
 - **Rules** for `mcph doctor run`: checks that inspect tool schemas, OAuth discovery, host compatibility, and best practices.
 - **Rubrics** for `mcph eval`: structured criteria and judge rubrics for grading agent session traces.
+
+For complete documentation on using and creating packs, visit the [MCP Harness Documentation](https://mcp-harness-io.github.io/mcph/latest/extending/packs/).
 
 ---
 
