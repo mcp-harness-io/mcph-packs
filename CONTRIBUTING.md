@@ -1,8 +1,8 @@
 # Contributing to MCP Harness Packs
 
-Thank you for contributing to `mcph-packs`! This repository holds official and community packs for [MCP Harness (`mcph`)](https://github.com/mcp-harness-io/mcph).
+Thank you for contributing to `mcph-packs`! This repository holds official and community packs for [MCP Harness (`mcph`)](https://github.com/mcp-harness-labs/mcph).
 
-For general information on authoring packs and rules, see the [MCP Harness Pack Authoring Guide](https://mcp-harness-io.github.io/mcph/latest/extending/authoring/) and [Official Documentation](https://mcp-harness-io.github.io/mcph/latest/).
+For general information on authoring packs and rules, see the [MCP Harness Pack Authoring Guide](https://mcp-harness-labs.github.io/mcph/latest/extending/authoring/) and [Official Documentation](https://mcp-harness-labs.github.io/mcph/latest/).
 
 ---
 

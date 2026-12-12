@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Rules for AI agents working in this repository (`mcp-harness-io/mcph-packs`).
+Rules for AI agents working in this repository (`mcp-harness-labs/mcph-packs`).
 
 ## Repository Purpose
 
